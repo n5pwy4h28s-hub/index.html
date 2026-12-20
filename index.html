@@ -1,0 +1,44 @@
+
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/framer-motion/10.16.4/framer-motion.js"></script>
+    <style>
+        @keyframes pulse-slow { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.02); } }
+        .animate-pulse-slow { animation: pulse-slow 3s infinite; }
+    </style>
+</head>
+<body class="bg-slate-900 text-white min-h-screen flex items-center justify-center p-4">
+<div class="max-w-4xl w-full text-center">
+        <h1 class="text-4xl md:text-5xl font-bold mb-2">Free GPT AI Bot</h1>
+        <p class="text-slate-400 mb-12">Безлимитный доступ к нейросетям со скидкой -70%</p>
+<div class="grid md:grid-cols-2 gap-8 items-center">
+<!-- Тариф: Месяц -->
+            <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700 hover:border-blue-500 transition-all">
+                <h2 class="text-xl font-semibold mb-4">На месяц</h2>
+                <div class="text-4xl font-bold mb-2">7.999 <span class="text-sm">сум</span></div>
+                <div class="text-red-400 line-through mb-6">26.999 сум</div>
+                <button class="w-full py-3 bg-blue-600 hover:bg-blue-700 rounded-xl font-bold transition-all">
+                    Выбрать тариф
+                </button>
+            </div>
+<!-- Тариф: Год (Акционный) -->
+            <div class="bg-gradient-to-b from-blue-600 to-indigo-800 p-8 rounded-2xl border-2 border-yellow-400 shadow-2xl shadow-blue-900/50 animate-pulse-slow">
+                <div class="bg-yellow-400 text-black text-xs font-bold px-3 py-1 rounded-full inline-block mb-4">
+                    ЛУЧШАЯ ВЫГОДА
+                </div>
+                <h2 class="text-2xl font-semibold mb-4">На год</h2>
+                <div class="text-5xl font-bold mb-2">69.999 <span class="text-sm">сум</span></div>
+                <div class="text-white/60 line-through mb-6">233.999 сум</div>
+                <button class="w-full py-3 bg-white text-blue-900 hover:bg-gray-100 rounded-xl font-bold transition-all">
+                    Активировать скидку
+                </button>
+            </div>
+</div>
+    </div>
+</body>
+</html>
+
+
