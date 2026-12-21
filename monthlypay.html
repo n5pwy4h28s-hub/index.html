@@ -1,44 +1,35 @@
 
 
+
 <!DOCTYPE html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>Оплата месяца</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оплата месяца | FreeGPT</title>
+    <script src="https://cdn.tailwindcss.com"></script>
     <style>
-        body { font-family: sans-serif; background: #f4f4f9; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
-        .card { background: white; padding: 30px; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); width: 320px; text-align: center; }
-        .card-display { background: #333; color: white; padding: 20px; border-radius: 10px; margin: 20px 0; font-family: monospace; font-size: 1.2em; }
-        .btn { background: #007bff; color: white; border: none; padding: 12px 25px; border-radius: 5px; cursor: pointer; width: 100%; font-size: 16px; }
+        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); }
     </style>
 </head>
-<body>
-    <div class="card" id="main-ui">
-        <h3>Оплата: 7.999 сум</h3>
-        <p>Переведите на карту:</p>
-        <div class="card-display">
-            4413 5976 0387 6747<br>
-            <small style="font-size: 0.6em;">A.J</small>
+<body class="bg-slate-950 text-white min-h-screen flex items-center justify-center p-4">
+    <div class="glass max-w-sm w-full p-8 rounded-3xl text-center shadow-2xl">
+        <h1 class="text-2xl font-bold mb-2">Подписка на месяц</h1>
+        <p class="text-slate-400 mb-6">Сумма к оплате: <span class="text-white font-bold">7.999 сум</span></p>
+<div class="bg-slate-900 p-6 rounded-2xl border border-blue-500/30 mb-6 cursor-pointer hover:border-blue-500 transition-all" onclick="copyCard()">
+            <p class="text-xs text-slate-500 mb-2">Нажмите для копирования:</p>
+            <div id="card-num" class="text-2xl font-mono font-bold text-blue-400">4413 5976 0387 6747</div>
+            <p class="text-[10px] text-slate-600 mt-1 uppercase tracking-widest">A.J</p>
         </div>
-        <button class="btn" onclick="startTimer()">Я оплатил</button>
-    </div>
-<div class="card" id="timer-ui" style="display:none;">
-        <h3>Проверка оплаты...</h3>
-        <div id="timer" style="font-size: 2.5em; font-weight: bold;">10:00</div>
+<a href="https://t.me/freegpt_aifree_bot" class="block w-full py-4 bg-blue-600 rounded-xl font-bold hover:bg-blue-700 transition-all mb-4">
+            Я оплатил (отправить чек)
+        </a>
+        <a href="index.html" class="text-slate-500 hover:text-white text-sm">Вернуться назад</a>
     </div>
 <script>
-        function startTimer() {
-            document.getElementById('main-ui').style.display = 'none';
-            document.getElementById('timer-ui').style.display = 'block';
-            let time = 600;
-            let display = document.getElementById('timer');
-            let interval = setInterval(() => {
-                let m = Math.floor(time / 60);
-                let s = time % 60;
-                display.innerText = `${m}:${s < 10 ? '0' : ''}${s}`;
-                if (time <= 0) { clearInterval(interval); alert('Время вышло'); }
-                time--;
-            }, 1000);
+        function copyCard() {
+            navigator.clipboard.writeText("4413 5976 0387 6747");
+            alert('Номер карты скопирован!');
         }
     </script>
 </body>
