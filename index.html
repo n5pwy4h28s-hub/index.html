@@ -1,43 +1,72 @@
 
 
+
 <!DOCTYPE html>
 <html lang="ru">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreeGPT Pro | Оплата подписки</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/framer-motion/10.16.4/framer-motion.js"></script>
     <style>
-        @keyframes pulse-slow { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.02); } }
-        .animate-pulse-slow { animation: pulse-slow 3s infinite; }
+        .glass { background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
     </style>
 </head>
-<body class="bg-slate-900 text-white min-h-screen flex items-center justify-center p-4">
-<div class="max-w-4xl w-full text-center">
-        <h1 class="text-4xl md:text-5xl font-bold mb-2">Free GPT AI Bot</h1>
-        <p class="text-slate-400 mb-12">Безлимитный доступ к нейросетям со скидкой -70%</p>
-<div class="grid md:grid-cols-2 gap-8 items-center">
-<!-- Тариф: Месяц -->
-            <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700 hover:border-blue-500 transition-all">
-                <h2 class="text-xl font-semibold mb-4">На месяц</h2>
-                <div class="text-4xl font-bold mb-2">7.999 <span class="text-sm">сум</span></div>
-                <div class="text-red-400 line-through mb-6">26.999 сум</div>
-                <a href="monthlypay.html" class="block w-full py-3 bg-blue-600 hover:bg-blue-700 rounded-xl font-bold transition-all">
-                    Выбрать тариф
-                </a>
-            </div>
-<!-- Тариф: Год (Акционный) -->
-            <div class="bg-gradient-to-b from-blue-600 to-indigo-800 p-8 rounded-2xl border-2 border-yellow-400 shadow-2xl shadow-blue-900/50 animate-pulse-slow">
-                <div class="bg-yellow-400 text-black text-xs font-bold px-3 py-1 rounded-full inline-block mb-4">
-                    ЛУЧШАЯ ВЫГОДА
+<body class="bg-slate-950 text-white min-h-screen font-sans">
+<div id="app" class="max-w-2xl mx-auto p-6 pt-12">
+        <!-- Заголовок -->
+        <div class="text-center mb-10">
+            <h1 class="text-4xl font-black mb-2 bg-gradient-to-r from-blue-400 to-indigo-500 bg-clip-text text-transparent">FreeGPT AI</h1>
+            <p class="text-slate-400">Выберите тариф для продолжения работы</p>
+        </div>
+<!-- Тарифы -->
+        <div id="tariffs" class="space-y-4">
+            <div class="glass p-6 rounded-2xl flex justify-between items-center hover:border-blue-500 transition-all cursor-pointer" onclick="showPayment(7999, 'Месяц')">
+                <div>
+                    <h2 class="text-xl font-bold">На месяц</h2>
+                    <p class="text-slate-400">7.999 сум</p>
                 </div>
-                <h2 class="text-2xl font-semibold mb-4">На год</h2>
-                <div class="text-5xl font-bold mb-2">69.999 <span class="text-sm">сум</span></div>
-                <div class="text-white/60 line-through mb-6">233.999 сум</div>
-                <a href="yearlypay.html" class="block w-full py-3 bg-white text-blue-900 hover:bg-gray-100 rounded-xl font-bold transition-all">
-                    Активировать скидку
-                </a>
+                <button class="bg-blue-600 px-6 py-2 rounded-lg font-bold">Выбрать</button>
             </div>
-</div>
+<div class="glass p-6 rounded-2xl flex justify-between items-center border-2 border-yellow-500/30 hover:border-yellow-500 transition-all cursor-pointer" onclick="showPayment(69999, 'Год')">
+                <div>
+                    <h2 class="text-xl font-bold text-yellow-400">На год</h2>
+                    <p class="text-slate-400">69.999 сум <span class="text-xs bg-yellow-500/20 text-yellow-500 px-2 py-1 rounded ml-2">ЭКОНОМИЯ 70%</span></p>
+                </div>
+                <button class="bg-yellow-500 text-black px-6 py-2 rounded-lg font-bold">Выбрать</button>
+            </div>
+        </div>
+<!-- Секция оплаты (скрыта) -->
+        <div id="payment" class="hidden glass p-8 rounded-3xl text-center">
+            <h2 class="text-2xl font-bold mb-6">Оплата: <span id="price"></span> сум</h2>
+<div class="bg-slate-900 p-6 rounded-2xl border border-blue-500/30 mb-6">
+                <p class="text-slate-400 text-sm mb-2">Номер карты для перевода:</p>
+                <div id="card-num" class="text-2xl md:text-3xl font-mono font-bold tracking-wider text-blue-400 cursor-pointer" onclick="copyCard()">4413 5976 0387 6747</div>
+                <p class="text-xs text-slate-500 mt-2">Нажмите на номер, чтобы скопировать</p>
+            </div>
+<div class="text-left space-y-3 mb-8 text-sm text-slate-300">
+                <p>1. Скопируйте номер карты выше.</p>
+                <p>2. Переведите сумму в приложении (Click/Payme).</p>
+                <p>3. Нажмите кнопку ниже, чтобы отправить чек боту.</p>
+            </div>
+<button onclick="window.location.href='https://t.me/ТВОЙ_БОТ_USERNAME'" class="w-full py-4 bg-blue-600 rounded-xl font-bold hover:bg-blue-700 transition-all">
+                Отправить чек в Telegram
+            </button>
+            <button onclick="location.reload()" class="mt-4 text-slate-500 hover:text-white">Назад к тарифам</button>
+        </div>
     </div>
+<script>
+        function showPayment(price, period) {
+            document.getElementById('tariffs').classList.add('hidden');
+            document.getElementById('payment').classList.remove('hidden');
+            document.getElementById('price').innerText = price;
+        }
+function copyCard() {
+            const num = document.getElementById('card-num').innerText;
+            navigator.clipboard.writeText(num);
+            alert('Номер карты скопирован!');
+        }
+    </script>
 </body>
 </html>
 
