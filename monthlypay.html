@@ -2,32 +2,20 @@
 
 
 
+
 <!DOCTYPE html>
-<html lang="ru">
-<head>
-    <meta charset="UTF-8">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        body { background: radial-gradient(circle at 50% -20%, #1e1b4b, #020617); min-height: 100vh; }
-        @keyframes fadeInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
-        .animate-fade { animation: fadeInUp 0.8s ease-out forwards; }
-        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(20px); border: 1px solid rgba(255, 255, 255, 0.1); }
-    </style>
-</head>
+<html lang="uz">
+<head><meta charset="UTF-8"><script src="https://cdn.tailwindcss.com"></script><style>body{background:radial-gradient(circle at 50% -20%, #1e1b4b, #020617);min-height:100vh}@keyframes fadeInUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}.animate-fade{animation:fadeInUp .8s ease-out forwards}.glass{background:rgba(255,255,255,0.03);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,0.1)}</style></head>
 <body class="text-white flex flex-col items-center justify-center p-6">
     <div class="animate-fade glass w-full max-w-sm p-12 rounded-[3rem] text-center shadow-2xl">
-        <h1 class="text-4xl font-black mb-2">Месячная подписка</h1>
-        <p class="text-slate-400 mb-12 text-lg">К оплате: <span class="text-white font-bold text-2xl">7.999 сум</span></p>
-        <div class="bg-black/40 p-8 rounded-3xl border border-blue-500/30 mb-10 cursor-pointer hover:border-blue-500 transition-all active:scale-95" onclick="copyCard()">
-            <p class="text-xs text-slate-500 uppercase tracking-widest mb-4">Нажмите для копирования:</p>
-            <div id="card-num" class="text-4xl font-mono font-bold text-blue-400 tracking-wider">4413 5976 0387 6747</div>
-            <p class="text-sm text-slate-600 mt-4 uppercase">A.J</p>
+        <h1 class="text-4xl font-black mb-2">1 Oy</h1><p class="text-slate-400 mb-12 text-lg">To'lov: <span class="text-white font-bold text-2xl">7.999 so'm</span></p>
+        <div class="bg-black/40 p-8 rounded-3xl border border-blue-500/30 mb-10 cursor-pointer hover:border-blue-500 transition-all active:scale-95" onclick="navigator.clipboard.writeText('4413 5976 0387 6747'); alert('Nusxalandi!');">
+            <p class="text-xs text-slate-500 uppercase tracking-widest mb-4">Kartani nusxalash uchun bosing:</p><div class="text-3xl font-mono font-bold text-blue-400 tracking-wider">4413 5976 0387 6747</div><p class="text-sm text-slate-600 mt-4 uppercase">A.J</p>
         </div>
-        <a href="https://t.me/wumoke?text=Оплатил%20месяц%20FreeGPT.%20Вот%20мой%20чек:" class="block w-full py-6 bg-blue-600 rounded-2xl font-bold text-lg hover:bg-blue-700 transition-all active:scale-95 mb-6">Я оплатил (отправить чек)</a>
-        <a href="instruction.html" class="block w-full py-4 bg-slate-800 rounded-2xl font-bold text-xs text-slate-400 hover:text-white transition-all mb-6 border border-slate-700">ℹ️ Как оплатить?</a>
-        <a href="index.html" class="text-slate-600 text-xs hover:text-white">Назад к тарифам</a>
+        <a href="https://t.me/wumoke?text=Oylik%20obunani%20to'ladim.%20Mana%20chekim:" class="block w-full py-6 bg-blue-600 rounded-2xl font-bold text-lg hover:bg-blue-700 transition-all active:scale-95 mb-6">To'ladim (cheklikni yuborish)</a>
+        <a href="instruction.html" class="block w-full py-4 bg-slate-800 rounded-2xl font-bold text-xs text-slate-400 hover:text-white transition-all mb-6 border border-slate-700">ℹ️ Qanday to'lash kerak?</a>
+        <a href="index.html" class="text-slate-600 text-xs hover:text-white">Orqaga</a>
     </div>
-    <script>function copyCard(){navigator.clipboard.writeText("4413 5976 0387 6747"); alert('Скопировано!');}</script>
 </body>
 </html>
 
