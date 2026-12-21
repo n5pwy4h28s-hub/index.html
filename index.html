@@ -1,72 +1,60 @@
 
 
 
+
+
 <!DOCTYPE html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FreeGPT Pro | Оплата подписки</title>
+    <title>FreeGPT AI | Premium Access</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
-        .glass { background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .glow { box-shadow: 0 0 20px rgba(59, 130, 246, 0.2); }
+        .bg-grid { background-image: radial-gradient(circle, #1e293b 1px, transparent 1px); background-size: 30px 30px; }
     </style>
 </head>
-<body class="bg-slate-950 text-white min-h-screen font-sans">
-<div id="app" class="max-w-2xl mx-auto p-6 pt-12">
-        <!-- Заголовок -->
-        <div class="text-center mb-10">
-            <h1 class="text-4xl font-black mb-2 bg-gradient-to-r from-blue-400 to-indigo-500 bg-clip-text text-transparent">FreeGPT AI</h1>
-            <p class="text-slate-400">Выберите тариф для продолжения работы</p>
+<body class="bg-slate-950 text-white min-h-screen bg-grid">
+<!-- Верхняя часть с "ИИ-статусом" -->
+    <div class="max-w-4xl mx-auto p-6 pt-12 text-center">
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-900/30 border border-blue-500/50 mb-6">
+            <span class="w-2 h-2 rounded-full bg-blue-400 animate-pulse"></span>
+            <span class="text-xs font-mono uppercase tracking-widest text-blue-300">AI Engine Online: GPT-4o</span>
+        </div>
+<h1 class="text-5xl font-black mb-6">FreeGPT <span class="text-blue-500">Intelligence</span></h1>
+        <p class="text-slate-400 max-w-lg mx-auto mb-12">Получите безлимитный доступ к самым мощным нейросетям. Генерация кода, текстов, изображений и анализ данных без ограничений.</p>
+<!-- Список фишек -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12">
+            <div class="glass p-4 rounded-xl border border-slate-800 bg-slate-900/50 text-xs text-slate-400">⚡ Мгновенные ответы</div>
+            <div class="glass p-4 rounded-xl border border-slate-800 bg-slate-900/50 text-xs text-slate-400">🎨 Генерация фото</div>
+            <div class="glass p-4 rounded-xl border border-slate-800 bg-slate-900/50 text-xs text-slate-400">💻 Написание кода</div>
+            <div class="glass p-4 rounded-xl border border-slate-800 bg-slate-900/50 text-xs text-slate-400">🧠 Анализ файлов</div>
         </div>
 <!-- Тарифы -->
-        <div id="tariffs" class="space-y-4">
-            <div class="glass p-6 rounded-2xl flex justify-between items-center hover:border-blue-500 transition-all cursor-pointer" onclick="showPayment(7999, 'Месяц')">
-                <div>
-                    <h2 class="text-xl font-bold">На месяц</h2>
-                    <p class="text-slate-400">7.999 сум</p>
-                </div>
-                <button class="bg-blue-600 px-6 py-2 rounded-lg font-bold">Выбрать</button>
-            </div>
-<div class="glass p-6 rounded-2xl flex justify-between items-center border-2 border-yellow-500/30 hover:border-yellow-500 transition-all cursor-pointer" onclick="showPayment(69999, 'Год')">
-                <div>
-                    <h2 class="text-xl font-bold text-yellow-400">На год</h2>
-                    <p class="text-slate-400">69.999 сум <span class="text-xs bg-yellow-500/20 text-yellow-500 px-2 py-1 rounded ml-2">ЭКОНОМИЯ 70%</span></p>
-                </div>
-                <button class="bg-yellow-500 text-black px-6 py-2 rounded-lg font-bold">Выбрать</button>
-            </div>
-        </div>
-<!-- Секция оплаты (скрыта) -->
-        <div id="payment" class="hidden glass p-8 rounded-3xl text-center">
-            <h2 class="text-2xl font-bold mb-6">Оплата: <span id="price"></span> сум</h2>
-<div class="bg-slate-900 p-6 rounded-2xl border border-blue-500/30 mb-6">
-                <p class="text-slate-400 text-sm mb-2">Номер карты для перевода:</p>
-                <div id="card-num" class="text-2xl md:text-3xl font-mono font-bold tracking-wider text-blue-400 cursor-pointer" onclick="copyCard()">4413 5976 0387 6747</div>
-                <p class="text-xs text-slate-500 mt-2">Нажмите на номер, чтобы скопировать</p>
-            </div>
-<div class="text-left space-y-3 mb-8 text-sm text-slate-300">
-                <p>1. Скопируйте номер карты выше.</p>
-                <p>2. Переведите сумму в приложении (Click/Payme).</p>
-                <p>3. Нажмите кнопку ниже, чтобы отправить чек боту.</p>
-            </div>
-<button onclick="window.location.href='https://t.me/ТВОЙ_БОТ_USERNAME'" class="w-full py-4 bg-blue-600 rounded-xl font-bold hover:bg-blue-700 transition-all">
-                Отправить чек в Telegram
-            </button>
-            <button onclick="location.reload()" class="mt-4 text-slate-500 hover:text-white">Назад к тарифам</button>
+        <div class="grid md:grid-cols-2 gap-6">
+            <a href="monthlypay.html" class="p-8 rounded-3xl border border-slate-800 bg-slate-900 hover:border-blue-500 transition-all text-left">
+                <h2 class="text-xl font-bold mb-2">Месячный доступ</h2>
+                <div class="text-3xl font-bold mb-4">7.999 <span class="text-sm font-normal text-slate-500">сум</span></div>
+                <ul class="text-sm text-slate-400 space-y-2 mb-6">
+                    <li>✓ Безлимитные чаты</li>
+                    <li>✓ Приоритетный доступ</li>
+                </ul>
+                <div class="w-full py-3 bg-slate-800 rounded-xl text-center font-bold">Выбрать</div>
+            </a>
+<a href="yearlypay.html" class="p-8 rounded-3xl border-2 border-yellow-500/30 bg-gradient-to-b from-slate-900 to-slate-950 hover:border-yellow-500 transition-all text-left">
+                <div class="text-yellow-500 text-xs font-bold uppercase tracking-widest mb-2">Рекомендуем</div>
+                <h2 class="text-xl font-bold mb-2">Годовой доступ</h2>
+                <div class="text-3xl font-bold mb-4">69.999 <span class="text-sm font-normal text-slate-500">сум</span></div>
+                <ul class="text-sm text-slate-400 space-y-2 mb-6">
+                    <li>✓ Всё из тарифа "Месяц"</li>
+                    <li>✓ Доступ к GPT-4o и Claude</li>
+                    <li>✓ Экономия 70%</li>
+                </ul>
+                <div class="w-full py-3 bg-yellow-500 text-black rounded-xl text-center font-bold">Активировать</div>
+            </a>
         </div>
     </div>
-<script>
-        function showPayment(price, period) {
-            document.getElementById('tariffs').classList.add('hidden');
-            document.getElementById('payment').classList.remove('hidden');
-            document.getElementById('price').innerText = price;
-        }
-function copyCard() {
-            const num = document.getElementById('card-num').innerText;
-            navigator.clipboard.writeText(num);
-            alert('Номер карты скопирован!');
-        }
-    </script>
 </body>
 </html>
 
