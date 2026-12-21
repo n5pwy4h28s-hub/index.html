@@ -1,52 +1,40 @@
 
 
-
-
 <!DOCTYPE html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FreeGPT Pro | AI Access</title>
+    <title>FreeGPT Pro | Intelligence</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
-        body { background: #050505; }
-        .app-card { background: linear-gradient(180deg, #111 0%, #050505 100%); border: 1px solid #222; }
+        body { background: radial-gradient(circle at 50% -20%, #1e1b4b, #020617); min-height: 100vh; }
+        .glass-card { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(20px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .gradient-text { background: linear-gradient(90deg, #60a5fa, #a78bfa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
     </style>
 </head>
-<body class="text-white font-sans antialiased flex justify-center items-center min-h-screen p-4">
-    <div class="app-card w-full max-w-md rounded-[2rem] p-8 shadow-2xl relative">
-        <!-- Статус -->
-        <div class="flex justify-center mb-6">
-            <div class="px-3 py-1 rounded-full bg-blue-900/20 border border-blue-500/30 text-[10px] text-blue-400 flex items-center gap-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-blue-500 animate-pulse"></span> GPT-4o ONLINE
-            </div>
-        </div>
-<div class="text-center mb-8">
-            <h1 class="text-3xl font-black mb-2">FreeGPT Pro</h1>
-            <p class="text-slate-500 text-sm">Ваш персональный ИИ-ассистент</p>
-        </div>
-<!-- Фишки -->
-        <div class="grid grid-cols-2 gap-3 mb-8">
-            <div class="p-3 rounded-2xl bg-white/5 border border-white/5 text-center"><div class="text-lg">⚡</div><div class="text-[10px] text-slate-400">Ultra Fast</div></div>
-            <div class="p-3 rounded-2xl bg-white/5 border border-white/5 text-center"><div class="text-lg">🧠</div><div class="text-[10px] text-slate-400">Smart AI</div></div>
-        </div>
-<!-- Тарифы -->
-        <div class="space-y-3 mb-8">
-            <a href="monthlypay.html" class="block p-4 rounded-2xl bg-white/5 border border-white/10 hover:border-blue-500 transition-all flex justify-between items-center">
-                <div><h2 class="font-bold text-sm">Месяц</h2><p class="text-[10px] text-slate-500">7.999 сум</p></div>
-                <div class="text-blue-500">→</div>
-            </a>
-            <a href="yearlypay.html" class="block p-4 rounded-2xl bg-blue-600/10 border border-yellow-500/30 hover:border-yellow-500 transition-all flex justify-between items-center relative">
-                <div><h2 class="font-bold text-sm text-yellow-500">Год (Best)</h2><p class="text-[10px] text-yellow-500/60">69.999 сум</p></div>
-                <div class="text-yellow-500">→</div>
-            </a>
-        </div>
-<footer class="text-center text-[10px] text-slate-700">
-            <p>Поддержка: <a href="tel:+998773017540" class="hover:text-blue-400">+998 77 (301) 75-40</a></p>
-            <p>© 2026 by Davronbekov | @wumoke</p>
-        </footer>
+<body class="text-white flex flex-col items-center justify-center p-6">
+    <div class="text-center mb-16">
+        <h1 class="text-6xl md:text-7xl font-black mb-6 gradient-text">FreeGPT Pro</h1>
+        <p class="text-slate-400 text-lg max-w-md mx-auto">Будущее искусственного интеллекта в твоем смартфоне. Безлимитно. Быстро. Мощно.</p>
     </div>
+    <div class="grid md:grid-cols-2 gap-8 w-full max-w-4xl">
+        <a href="monthlypay.html" class="glass-card p-10 rounded-[2rem] hover:scale-[1.02] transition-transform border-b-4 border-blue-500">
+            <h2 class="text-2xl font-bold mb-2">Месячный доступ</h2>
+            <div class="text-5xl font-black mb-8">7.999 <span class="text-lg font-normal text-slate-500">сум</span></div>
+            <div class="w-full py-5 bg-blue-600 rounded-2xl font-bold text-center text-lg">Выбрать план</div>
+        </a>
+        <a href="yearlypay.html" class="glass-card p-10 rounded-[2rem] hover:scale-[1.02] transition-transform border-b-4 border-yellow-500 bg-gradient-to-b from-yellow-500/10 to-transparent">
+            <div class="text-yellow-500 font-bold uppercase tracking-widest text-xs mb-2">Рекомендуем</div>
+            <h2 class="text-2xl font-bold mb-2">Годовой доступ</h2>
+            <div class="text-5xl font-black mb-8">69.999 <span class="text-lg font-normal text-slate-500">сум</span></div>
+            <div class="w-full py-5 bg-yellow-500 text-black rounded-2xl font-bold text-center text-lg">Активировать</div>
+        </a>
+    </div>
+    <footer class="mt-20 text-center text-slate-500 text-sm">
+        <p>Поддержка: <a href="tel:+998773017540" class="text-blue-400">+998 77 (301) 75-40</a></p>
+        <p class="mt-2 font-mono">© 2026 by Davronbekov | @wumoke</p>
+    </footer>
 </body>
 </html>
 
