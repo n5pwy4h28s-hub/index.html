@@ -3,42 +3,71 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
+    <meta charset="UTF-8">
     <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/framer-motion/10.16.4/framer-motion.js"></script>
     <style>
         @keyframes pulse-slow { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.02); } }
         .animate-pulse-slow { animation: pulse-slow 3s infinite; }
+        .hidden-section { display: none; }
     </style>
 </head>
 <body class="bg-slate-900 text-white min-h-screen flex items-center justify-center p-4">
-<div class="max-w-4xl w-full text-center">
+<!-- Основной контент -->
+    <div id="main-content" class="max-w-4xl w-full text-center">
         <h1 class="text-4xl md:text-5xl font-bold mb-2">Free GPT AI Bot</h1>
         <p class="text-slate-400 mb-12">Безлимитный доступ к нейросетям со скидкой -70%</p>
-<div class="grid md:grid-cols-2 gap-8 items-center">
-<!-- Тариф: Месяц -->
+        <div class="grid md:grid-cols-2 gap-8 items-center">
+            <!-- Тариф: Месяц -->
             <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700 hover:border-blue-500 transition-all">
                 <h2 class="text-xl font-semibold mb-4">На месяц</h2>
                 <div class="text-4xl font-bold mb-2">7.999 <span class="text-sm">сум</span></div>
-                <div class="text-red-400 line-through mb-6">26.999 сум</div>
-                <button class="w-full py-3 bg-blue-600 hover:bg-blue-700 rounded-xl font-bold transition-all">
-                    Выбрать тариф
-                </button>
+                <button onclick="openPayment(7999, 'Месяц')" class="w-full py-3 bg-blue-600 hover:bg-blue-700 rounded-xl font-bold transition-all">Выбрать тариф</button>
             </div>
-<!-- Тариф: Год (Акционный) -->
+            <!-- Тариф: Год -->
             <div class="bg-gradient-to-b from-blue-600 to-indigo-800 p-8 rounded-2xl border-2 border-yellow-400 shadow-2xl shadow-blue-900/50 animate-pulse-slow">
-                <div class="bg-yellow-400 text-black text-xs font-bold px-3 py-1 rounded-full inline-block mb-4">
-                    ЛУЧШАЯ ВЫГОДА
-                </div>
                 <h2 class="text-2xl font-semibold mb-4">На год</h2>
                 <div class="text-5xl font-bold mb-2">69.999 <span class="text-sm">сум</span></div>
-                <div class="text-white/60 line-through mb-6">233.999 сум</div>
-                <button class="w-full py-3 bg-white text-blue-900 hover:bg-gray-100 rounded-xl font-bold transition-all">
-                    Активировать скидку
-                </button>
+                <button onclick="openPayment(69999, 'Год')" class="w-full py-3 bg-white text-blue-900 hover:bg-gray-100 rounded-xl font-bold transition-all">Активировать скидку</button>
             </div>
-</div>
+        </div>
     </div>
+<!-- Блок оплаты (скрыт по умолчанию) -->
+    <div id="payment-section" class="hidden-section bg-slate-800 p-8 rounded-2xl border border-slate-700 max-w-sm w-full text-center">
+        <h2 class="text-2xl font-bold mb-4">Оплата: <span id="price-display"></span> сум</h2>
+        <div class="bg-slate-900 p-6 rounded-xl border border-slate-700 my-6 font-mono text-xl">
+            4413 5976 0387 6747<br>
+            <span class="text-sm text-slate-400">A.J</span>
+        </div>
+        <button onclick="startTimer()" class="w-full py-3 bg-green-600 hover:bg-green-700 rounded-xl font-bold">Я оплатил</button>
+    </div>
+<!-- Таймер (скрыт по умолчанию) -->
+    <div id="timer-section" class="hidden-section bg-slate-800 p-8 rounded-2xl border border-slate-700 max-w-sm w-full text-center">
+        <h2 class="text-xl mb-4">Проверка платежа...</h2>
+        <div id="timer" class="text-5xl font-bold text-yellow-400">10:00</div>
+    </div>
+<script>
+        function openPayment(price, period) {
+            document.getElementById('main-content').classList.add('hidden-section');
+            document.getElementById('payment-section').classList.remove('hidden-section');
+            document.getElementById('price-display').innerText = price;
+        }
+function startTimer() {
+            document.getElementById('payment-section').classList.add('hidden-section');
+            document.getElementById('timer-section').classList.remove('hidden-section');
+            let time = 600;
+            let display = document.getElementById('timer');
+            let interval = setInterval(() => {
+                let m = Math.floor(time / 60);
+                let s = time % 60;
+                display.innerText = `${m}:${s < 10 ? '0' : ''}${s}`;
+                if (time <= 0) { clearInterval(interval); alert('Время вышло'); }
+                time--;
+            }, 1000);
+        }
+    </script>
 </body>
 </html>
+
+
 
 
