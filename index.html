@@ -1,38 +1,52 @@
 
 
+
+
 <!DOCTYPE html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FreeGPT Pro | Оплата подписки</title>
+    <title>FreeGPT Pro | AI Access</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <style>.bg-grid { background-image: radial-gradient(circle, #1e293b 1px, transparent 1px); background-size: 30px 30px; }</style>
+    <style>
+        body { background: #050505; }
+        .app-card { background: linear-gradient(180deg, #111 0%, #050505 100%); border: 1px solid #222; }
+    </style>
 </head>
-<body class="bg-slate-950 text-white min-h-screen bg-grid font-sans">
-    <div class="max-w-2xl mx-auto p-6 pt-12">
-        <div class="text-center mb-10">
-            <h1 class="text-4xl font-black mb-2 bg-gradient-to-r from-blue-400 to-indigo-500 bg-clip-text text-transparent">FreeGPT AI</h1>
-            <p class="text-slate-400">Выберите тариф для продолжения работы</p>
+<body class="text-white font-sans antialiased flex justify-center items-center min-h-screen p-4">
+    <div class="app-card w-full max-w-md rounded-[2rem] p-8 shadow-2xl relative">
+        <!-- Статус -->
+        <div class="flex justify-center mb-6">
+            <div class="px-3 py-1 rounded-full bg-blue-900/20 border border-blue-500/30 text-[10px] text-blue-400 flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-blue-500 animate-pulse"></span> GPT-4o ONLINE
+            </div>
         </div>
-        <div class="space-y-4">
-            <a href="monthlypay.html" class="block p-6 rounded-2xl bg-slate-900 border border-slate-800 hover:border-blue-500 transition-all">
-                <h2 class="text-xl font-bold">На месяц</h2>
-                <p class="text-slate-400">7.999 сум</p>
+<div class="text-center mb-8">
+            <h1 class="text-3xl font-black mb-2">FreeGPT Pro</h1>
+            <p class="text-slate-500 text-sm">Ваш персональный ИИ-ассистент</p>
+        </div>
+<!-- Фишки -->
+        <div class="grid grid-cols-2 gap-3 mb-8">
+            <div class="p-3 rounded-2xl bg-white/5 border border-white/5 text-center"><div class="text-lg">⚡</div><div class="text-[10px] text-slate-400">Ultra Fast</div></div>
+            <div class="p-3 rounded-2xl bg-white/5 border border-white/5 text-center"><div class="text-lg">🧠</div><div class="text-[10px] text-slate-400">Smart AI</div></div>
+        </div>
+<!-- Тарифы -->
+        <div class="space-y-3 mb-8">
+            <a href="monthlypay.html" class="block p-4 rounded-2xl bg-white/5 border border-white/10 hover:border-blue-500 transition-all flex justify-between items-center">
+                <div><h2 class="font-bold text-sm">Месяц</h2><p class="text-[10px] text-slate-500">7.999 сум</p></div>
+                <div class="text-blue-500">→</div>
             </a>
-            <a href="yearlypay.html" class="block p-6 rounded-2xl bg-slate-900 border-2 border-yellow-500/30 hover:border-yellow-500 transition-all">
-                <h2 class="text-xl font-bold text-yellow-400">На год</h2>
-                <p class="text-slate-400">69.999 сум <span class="text-xs bg-yellow-500/20 text-yellow-500 px-2 py-1 rounded ml-2">ЭКОНОМИЯ 70%</span></p>
+            <a href="yearlypay.html" class="block p-4 rounded-2xl bg-blue-600/10 border border-yellow-500/30 hover:border-yellow-500 transition-all flex justify-between items-center relative">
+                <div><h2 class="font-bold text-sm text-yellow-500">Год (Best)</h2><p class="text-[10px] text-yellow-500/60">69.999 сум</p></div>
+                <div class="text-yellow-500">→</div>
             </a>
         </div>
+<footer class="text-center text-[10px] text-slate-700">
+            <p>Поддержка: <a href="tel:+998773017540" class="hover:text-blue-400">+998 77 (301) 75-40</a></p>
+            <p>© 2026 by Davronbekov | @wumoke</p>
+        </footer>
     </div>
-    <footer class="mt-12 mb-8 text-center text-slate-600 text-xs">
-        <div class="space-y-2">
-            <p>Поддержка: <a href="tel:+998773017540" class="text-blue-400 hover:underline">+998 77 (301) 75-40</a> | @wumoke</p>
-            <p class="text-red-500/80 font-bold">⚠️ ВНИМАНИЕ: Не переводите деньги третьим лицам!</p>
-            <p class="pt-4 border-t border-slate-800">© 2026 by Davronbekov</p>
-        </div>
-    </footer>
 </body>
 </html>
 
