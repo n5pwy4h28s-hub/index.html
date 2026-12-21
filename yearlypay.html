@@ -2,38 +2,33 @@
 
 
 
+
+
 <!DOCTYPE html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Оплата года | FreeGPT</title>
+    <title>Оплата | FreeGPT</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); }
-    </style>
+    <style>.bg-grid { background-image: radial-gradient(circle, #1e293b 1px, transparent 1px); background-size: 30px 30px; }</style>
 </head>
-<body class="bg-slate-950 text-white min-h-screen flex items-center justify-center p-4">
-    <div class="glass max-w-sm w-full p-8 rounded-3xl text-center border-2 border-yellow-500/20 shadow-2xl shadow-yellow-500/10">
-        <div class="inline-block px-3 py-1 bg-yellow-500/20 text-yellow-500 rounded-full text-xs font-bold mb-4">ЛУЧШИЙ ВЫБОР</div>
-        <h1 class="text-2xl font-bold mb-2">Подписка на год</h1>
-        <p class="text-slate-400 mb-6">Сумма к оплате: <span class="text-white font-bold">69.999 сум</span></p>
-<div class="bg-slate-900 p-6 rounded-2xl border border-yellow-500/30 mb-6 cursor-pointer hover:border-yellow-500 transition-all" onclick="copyCard()">
-            <p class="text-xs text-slate-500 mb-2">Нажмите для копирования:</p>
-            <div id="card-num" class="text-2xl font-mono font-bold text-yellow-400">4413 5976 0387 6747</div>
-            <p class="text-[10px] text-slate-600 mt-1 uppercase tracking-widest">A.J</p>
+<body class="bg-slate-950 text-white min-h-screen flex items-center justify-center p-4 bg-grid">
+    <div class="max-w-sm w-full bg-slate-900 p-8 rounded-3xl border-2 border-yellow-500/30 shadow-2xl shadow-yellow-500/10 text-center">
+        <div class="inline-block px-3 py-1 bg-yellow-500/10 text-yellow-500 rounded-full text-[10px] font-bold uppercase tracking-widest mb-4">Выгодный выбор</div>
+        <h1 class="text-2xl font-bold mb-2">Годовая подписка</h1>
+        <p class="text-slate-400 mb-8">К оплате: <span class="text-white font-bold text-xl">69.999 сум</span></p>
+<div class="bg-slate-950 p-6 rounded-2xl border border-yellow-500/30 mb-6 cursor-pointer hover:border-yellow-500 transition-all" onclick="copyCard()">
+            <p class="text-[10px] text-slate-500 uppercase tracking-widest mb-2">Скопировать карту:</p>
+            <div class="text-2xl font-mono font-bold text-yellow-400">4413 5976 0387 6747</div>
+            <p class="text-[10px] text-slate-600 mt-2 uppercase">A.J</p>
         </div>
-<a href="https://t.me/freegpt_aifree_bot" class="block w-full py-4 bg-yellow-500 text-black rounded-xl font-bold hover:bg-yellow-400 transition-all mb-4">
+<a href="https://t.me/wumoke?text=Привет!%20Я%20оплатил%20подписку%20на%20год.%20Вот%20мой%20чек:" class="block w-full py-4 bg-yellow-500 text-black rounded-xl font-bold hover:bg-yellow-400 transition-all mb-4">
             Я оплатил (отправить чек)
         </a>
-        <a href="index.html" class="text-slate-500 hover:text-white text-sm">Вернуться назад</a>
+        <a href="index.html" class="text-slate-500 hover:text-white text-sm">Назад к тарифам</a>
     </div>
-<script>
-        function copyCard() {
-            navigator.clipboard.writeText("4413 5976 0387 6747");
-            alert('Номер карты скопирован!');
-        }
-    </script>
+    <script>function copyCard() { navigator.clipboard.writeText("4413 5976 0387 6747"); alert('Номер карты скопирован!'); }</script>
 </body>
 </html>
 
