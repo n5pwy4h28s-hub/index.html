@@ -7,23 +7,25 @@
 <head>
     <meta charset="UTF-8">
     <script src="https://cdn.tailwindcss.com"></script>
-    <style>body { background: #050505; } .app-card { background: #111; border: 1px solid #333; }</style>
+    <style>body { background: radial-gradient(circle at 50% -20%, #1e1b4b, #020617); min-height: 100vh; } .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(20px); border: 1px solid rgba(255, 255, 255, 0.1); }</style>
 </head>
-<body class="text-white flex justify-center items-center min-h-screen p-4">
-    <div class="app-card w-full max-w-sm rounded-[2rem] p-8 text-center border-2 border-yellow-500/20">
-        <div class="text-yellow-500 text-[10px] font-bold uppercase mb-2">Выгодный выбор</div>
-        <h1 class="font-bold text-xl mb-1">Годовая подписка</h1>
-        <p class="text-slate-500 text-sm mb-6">Сумма: 69.999 сум</p>
-<div class="bg-black p-6 rounded-2xl border border-yellow-500/30 mb-6 cursor-pointer" onclick="copyCard()">
-            <p class="text-[9px] text-slate-600 uppercase tracking-widest mb-2">Нажмите, чтобы скопировать:</p>
-            <div id="card-num" class="text-xl font-mono font-bold text-yellow-400">4413 5976 0387 6747</div>
-            <p class="text-[9px] text-slate-700 mt-2">A.J</p>
+<body class="text-white flex flex-col items-center justify-center p-6">
+    <div class="glass w-full max-w-lg p-12 rounded-[3rem] text-center border-2 border-yellow-500/20 shadow-2xl">
+        <div class="text-yellow-500 font-bold uppercase tracking-widest text-sm mb-4">Выгодный выбор</div>
+        <h1 class="text-4xl font-black mb-2">Годовая подписка</h1>
+        <p class="text-slate-400 mb-12 text-lg">К оплате: <span class="text-white font-bold text-2xl">69.999 сум</span></p>
+        <div class="bg-black/40 p-8 rounded-3xl border border-yellow-500/30 mb-10 cursor-pointer hover:border-yellow-500 transition-all" onclick="copyCard()">
+            <p class="text-xs text-slate-500 uppercase tracking-widest mb-4">Нажмите на номер для копирования:</p>
+            <div id="card-num" class="text-4xl md:text-5xl font-mono font-bold text-yellow-400 tracking-wider">4413 5976 0387 6747</div>
+            <p class="text-sm text-slate-600 mt-4 uppercase">A.J</p>
         </div>
-<a href="https://t.me/wumoke?text=Оплатил%20год%20FreeGPT" class="block w-full py-3 bg-yellow-500 text-black rounded-xl font-bold text-sm mb-3">Я оплатил (отправить чек)</a>
-        <a href="index.html" class="text-slate-600 text-xs hover:text-white">Назад</a>
+        <a href="https://t.me/wumoke?text=Оплатил%20год%20FreeGPT.%20Вот%20мой%20чек:" class="block w-full py-6 bg-yellow-500 text-black rounded-2xl font-bold text-lg hover:bg-yellow-400 transition-all mb-6">Я оплатил (отправить чек)</a>
+        <a href="index.html" class="text-slate-500 hover:text-white">Назад к тарифам</a>
     </div>
     <script>function copyCard(){navigator.clipboard.writeText("4413 5976 0387 6747"); alert('Скопировано!');}</script>
 </body>
 </html>
+
+
 
 
