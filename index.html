@@ -2,132 +2,92 @@
 <!DOCTYPE html>
 <html lang="uz">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FreeGPT Pro — Sun'iy intellekt Telegramda</title>
-    <script src="https://tailwindcss.com"></script>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreeGPT Pro</title>
+    <script>
+        var s = document.createElement('script');
+        s.src = 'https://' + 'https://tailwindcss.com';
+        document.head.appendChild(s);
+    </script>
     <style>
-        body {
-            background: radial-gradient(circle at 50% -15%, #1e1b4b, #020617 70%);
-            min-height: 100vh;
-        }
-        @keyframes fadeInUp {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        .animate-fade { animation: fadeInUp 0.7s ease-out forwards; }
-        .glass-card {
-            background: rgba(255, 255, 255, 0.03);
-            backdrop-filter: blur(20px);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-        }
+        body{background:radial-gradient(circle at 50% -20%, #1e1b4b, #020617);min-height:100vh}
+        @keyframes fadeInUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+        .animate-fade{animation:fadeInUp .8s ease-out forwards}
+        .glass-card{background:rgba(255,255,255,0.03);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,0.1)}
     </style>
 </head>
-<body class="text-white flex flex-col items-center justify-center px-5 py-12 selection:bg-blue-500 selection:text-white">
+<body class="text-white flex flex-col items-center justify-center p-6">
 
-    <!-- Бейдж -->
-    <div class="animate-fade mb-5 inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-card text-xs font-medium text-blue-300 border border-blue-500/20">
-        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-        <span>@FreeGPT_freeai_bot • 24/7 Online</span>
-    </div>
-
-    <!-- Заголовок и кнопка теста -->
-    <div class="animate-fade text-center mb-12 max-w-2xl">
-        <h1 class="text-5xl md:text-7xl font-black mb-5 bg-gradient-to-r from-blue-400 via-indigo-400 to-purple-400 bg-clip-text text-transparent tracking-tight">
-            FreeGPT Pro
-        </h1>
-        <p class="text-slate-300 text-base md:text-lg max-w-lg mx-auto leading-relaxed mb-8">
-            Sun'iy intellekt kelajagi smartfoningizda. Cheksiz. Tez. Kuchli.<br>
-            <span class="text-slate-400 text-sm">Умный ИИ-помощник прямо в вашем Telegram без лишних настроек.</span>
-        </p>
-
-        <a href="https://t.me" target="_blank" rel="noopener noreferrer"
-           class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/15 font-semibold text-sm md:text-base transition-all hover:scale-[1.02] active:scale-95">
-            <span>🎁 Bepul sinab ko‘rish (5 ta so‘rov) / Попробовать бесплатно</span>
-        </a>
-    </div>
-
-    <!-- 3 карточки преимуществ -->
-    <div class="animate-fade grid grid-cols-1 md:grid-cols-3 gap-4 w-full max-w-4xl mb-12">
-        <div class="glass-card p-6 rounded-2xl">
-            <div class="text-2xl mb-3">⚡</div>
-            <h3 class="font-bold text-base mb-1">Tezkor javob / Быстрый ответ</h3>
-            <p class="text-slate-400 text-xs leading-relaxed">
-                Referat, esse, kod va murakkab masalalarni 5 soniyada yechadi. / Рефераты, код и задачи за 5 секунд.
-            </p>
-        </div>
-        <div class="glass-card p-6 rounded-2xl">
-            <div class="text-2xl mb-3">🇺🇿🇷🇺</div>
-            <h3 class="font-bold text-base mb-1">O‘zbek va Rus tillarida</h3>
-            <p class="text-slate-400 text-xs leading-relaxed">
-                Ikkala tilda ham xatosiz tushunadi va ravon javob beradi. / Грамотно отвечает на узбекском и русском.
-            </p>
-        </div>
-        <div class="glass-card p-6 rounded-2xl">
-            <div class="text-2xl mb-3">💳</div>
-            <h3 class="font-bold text-base mb-1">Qulay to‘lov / Удобная оплата</h3>
-            <p class="text-slate-400 text-xs leading-relaxed">
-                Xorijiy kartalar shart emas — Uzcard, Humo, Click va Payme orqali to‘lang. / Оплата в сумах без зарубежных карт.
-            </p>
-        </div>
-    </div>
-
-    <!-- Тарифы -->
-    <div class="animate-fade grid md:grid-cols-2 gap-6 w-full max-w-4xl">
+    <!-- Заголовок и кнопка бесплатного теста -->
+    <div class="animate-fade text-center mb-12">
+        <h1 class="text-6xl md:text-7xl font-black mb-6 bg-gradient-to-r from-blue-400 to-indigo-500 bg-clip-text text-transparent">FreeGPT Pro</h1>
+        <p class="text-slate-400 text-lg max-w-md mx-auto mb-8">Sun'iy intellekt kelajagi smartfoningizda. Cheksiz. Tez. Kuchli.</p>
         
-        <!-- Месяц -->
-        <a href="monthlypay.html" class="glass-card p-8 md:p-10 rounded-[2rem] hover:scale-[1.02] active:scale-95 transition-all border-b-4 border-blue-500 flex flex-col justify-between group">
-            <div>
-                <div class="text-blue-400 font-semibold uppercase tracking-wider text-xs mb-2">Start / Базовый</div>
-                <h2 class="text-2xl font-bold mb-2">1 Oy / 1 Месяц</h2>
-                <div class="text-4xl md:text-5xl font-black mb-6">
-                    7.999 <span class="text-base font-normal text-slate-400">so'm</span>
-                </div>
-                <ul class="space-y-3 text-sm text-slate-300 mb-8">
-                    <li class="flex items-center gap-2.5"><span class="text-blue-400">✓</span> Cheksiz matnli so‘rovlar / Безлимит запросов</li>
-                    <li class="flex items-center gap-2.5"><span class="text-blue-400">✓</span> Navbatsiz tezkor javob / Высокая скорость</li>
-                    <li class="flex items-center gap-2.5"><span class="text-blue-400">✓</span> 24/7 qo‘llab-quvvatlash / Поддержка 24/7</li>
-                </ul>
-            </div>
-            <div class="w-full py-4 bg-blue-600 group-hover:bg-blue-500 rounded-2xl font-bold text-center text-base transition-colors">
-                Tanlash / Выбрать
-            </div>
+        <a id="bot-link" href="#" target="_blank" class="inline-block glass-card px-8 py-4 rounded-2xl font-bold text-base hover:scale-[1.02] active:scale-95 transition-all border border-blue-500/40 text-blue-300">
+            🎁 Bepul sinab ko‘rish (5 ta so‘rov) / Попробовать бесплатно
         </a>
-
-        <!-- Год -->
-        <a href="yearlypay.html" class="glass-card p-8 md:p-10 rounded-[2rem] hover:scale-[1.02] active:scale-95 transition-all border-b-4 border-yellow-500 bg-gradient-to-b from-yellow-500/10 to-transparent flex flex-col justify-between relative group">
-            <div>
-                <div class="flex items-center justify-between gap-2 mb-2">
-                    <span class="text-yellow-400 font-bold uppercase tracking-widest text-xs">Eng yaxshi / Рекомендуем</span>
-                    <span class="px-2.5 py-0.5 rounded-full bg-yellow-500/20 text-yellow-300 text-xs font-semibold">-27% tejaladi</span>
-                </div>
-                <h2 class="text-2xl font-bold mb-2">1 Yil / 1 Год</h2>
-                <div class="text-4xl md:text-5xl font-black mb-6">
-                    69.999 <span class="text-base font-normal text-slate-400">so'm</span>
-                </div>
-                <ul class="space-y-3 text-sm text-slate-300 mb-8">
-                    <li class="flex items-center gap-2.5"><span class="text-yellow-400">✓</span> Barcha oylik imkoniyatlar / Всё из тарифа на месяц</li>
-                    <li class="flex items-center gap-2.5"><span class="text-yellow-400">✓</span> 26.000 so‘m foyda / Выгода 26.000 сум</li>
-                    <li class="flex items-center gap-2.5"><span class="text-yellow-400">✓</span> Yangi funksiyalarga birinchi kirish / Ранний доступ</li>
-                </ul>
-            </div>
-            <div class="w-full py-4 bg-yellow-500 group-hover:bg-yellow-400 text-black rounded-2xl font-bold text-center text-base transition-colors">
-                Faollashtirish / Активировать
-            </div>
-        </a>
-
     </div>
 
-    <!-- Платежные системы -->
+    <!-- 3 карточки преимуществ в вашем glass-card стиле -->
+    <div class="animate-fade grid md:grid-cols-3 gap-6 w-full max-w-4xl mb-10">
+        <div class="glass-card p-6 rounded-[1.5rem]">
+            <div class="text-2xl mb-2">⚡</div>
+            <h3 class="font-bold text-base mb-1">Tezkor javob / Быстрый ответ</h3>
+            <p class="text-slate-400 text-xs leading-relaxed">Referat, esse, kod va masalalarni 5 soniyada yechadi. / Рефераты и код за 5 секунд.</p>
+        </div>
+        <div class="glass-card p-6 rounded-[1.5rem]">
+            <div class="text-2xl mb-2">🇺🇿🇷🇺</div>
+            <h3 class="font-bold text-base mb-1">O‘zbek va Rus tillarida</h3>
+            <p class="text-slate-400 text-xs leading-relaxed">Ikkala tilda ham xatosiz tushunadi va javob beradi. / Грамотно на двух языках.</p>
+        </div>
+        <div class="glass-card p-6 rounded-[1.5rem]">
+            <div class="text-2xl mb-2">💳</div>
+            <h3 class="font-bold text-base mb-1">Qulay to‘lov / Удобная оплата</h3>
+            <p class="text-slate-400 text-xs leading-relaxed">Uzcard, Humo, Click va Payme orqali so‘mda to‘lang. / Оплата в сумах без зарубежных карт.</p>
+        </div>
+    </div>
+
+    <!-- Ваши карточки тарифов -->
+    <div class="animate-fade grid md:grid-cols-2 gap-8 w-full max-w-4xl">
+        <a href="monthlypay.html" class="glass-card p-10 rounded-[2rem] hover:scale-[1.02] active:scale-95 transition-all border-b-4 border-blue-500 flex flex-col justify-between">
+            <div>
+                <h2 class="text-2xl font-bold mb-2">1 Oy / 1 Месяц</h2>
+                <div class="text-5xl font-black mb-6">7.999 <span class="text-lg font-normal text-slate-500">so'm</span></div>
+                <ul class="space-y-2.5 text-sm text-slate-300 mb-8">
+                    <li>✓ Cheksiz matnli so‘rovlar / Безлимит запросов</li>
+                    <li>✓ Navbatsiz tezkor javob / Высокая скорость</li>
+                    <li>✓ 24/7 qo‘llab-quvvatlash / Поддержка 24/7</li>
+                </ul>
+            </div>
+            <div class="w-full py-5 bg-blue-600 rounded-2xl font-bold text-center text-lg">Tanlash / Выбрать</div>
+        </a>
+
+        <a href="yearlypay.html" class="glass-card p-10 rounded-[2rem] hover:scale-[1.02] active:scale-95 transition-all border-b-4 border-yellow-500 bg-gradient-to-b from-yellow-500/10 to-transparent flex flex-col justify-between">
+            <div>
+                <div class="text-yellow-500 font-bold uppercase tracking-widest text-xs mb-2">Eng yaxshi / Рекомендуем</div>
+                <h2 class="text-2xl font-bold mb-2">1 Yil / 1 Год</h2>
+                <div class="text-5xl font-black mb-6">69.999 <span class="text-lg font-normal text-slate-500">so'm</span></div>
+                <ul class="space-y-2.5 text-sm text-slate-300 mb-8">
+                    <li>✓ Barcha oylik imkoniyatlar / Всё из тарифа на месяц</li>
+                    <li>✓ 26.000 so‘m foyda / Выгода 26.000 сум</li>
+                    <li>✓ Yangi funksiyalarga birinchi kirish / Ранний доступ</li>
+                </ul>
+            </div>
+            <div class="w-full py-5 bg-yellow-500 text-black rounded-2xl font-bold text-center text-lg">Faollashtirish / Активировать</div>
+        </a>
+    </div>
+
     <p class="animate-fade mt-8 text-center text-slate-400 text-xs">
-        To‘lov: Uzcard, Humo, Click, Payme • Aktivatsiya 5 daqiqada / Оплата в сумах • Активация за 5 минут
+        To‘lov: Uzcard, Humo, Click, Payme • Aktivatsiya 5 daqiqada / Активация за 5 минут
     </p>
 
-    <!-- Футер -->
-    <footer class="animate-fade mt-12 text-center text-slate-500 text-sm">
-        <p>Yordam / Поддержка: <a href="tel:+998773017540" class="text-blue-400 hover:underline">+998 77 (301) 75-40</a></p>
-        <p class="mt-2 font-mono text-xs">© 2026 by Davronbekov | <a href="https://t.me" target="_blank" rel="noopener noreferrer" class="hover:text-slate-300">@wumoke</a></p>
+    <footer class="animate-fade mt-16 text-center text-slate-500 text-sm">
+        <p>Yordam / Поддержка: <a href="tel:+998773017540" class="text-blue-400">+998 77 (301) 75-40</a></p>
+        <p class="mt-2 font-mono">© 2026 by Davronbekov | @wumoke</p>
     </footer>
 
+    <script>
+        document.getElementById('bot-link').href = 'https://' + 't.me/FreeGPT_freeai_bot';
+    </script>
 </body>
 </html>
