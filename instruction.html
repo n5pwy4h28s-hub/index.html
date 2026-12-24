@@ -1,16 +1,91 @@
-
-
-
 <!DOCTYPE html>
 <html lang="uz">
-<head><meta charset="UTF-8"><script src="https://cdn.tailwindcss.com"></script><style>body{background:radial-gradient(circle at 50% -20%, #1e1b4b, #020617);min-height:100vh}@keyframes fadeInUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}.animate-fade{animation:fadeInUp .8s ease-out forwards}.glass{background:rgba(255,255,255,0.03);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,0.1)}</style></head>
-<body class="text-white flex flex-col items-center justify-center p-6">
-    <div class="animate-fade glass w-full max-w-lg p-10 rounded-[3rem] shadow-2xl">
-        <h1 class="text-3xl font-black mb-8 text-center">To'lov bo'yicha yo'riqnoma</h1>
-        <div class="space-y-6 text-slate-300"><div class="flex gap-4"><div class="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center font-bold shrink-0">1</div><p>Bank ilovasini oching (Click, Payme, Uzum).</p></div><div class="flex gap-4"><div class="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center font-bold shrink-0">2</div><p><b>"O'tkazma"</b> (P2P) bo'limini tanlang va karta raqamini kiriting.</p></div><div class="flex gap-4"><div class="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center font-bold shrink-0">3</div><p>Summani kiriting va to'lovni tasdiqlang.</p></div><div class="flex gap-4"><div class="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center font-bold shrink-0">4</div><p>Chekni skrinshot qiling va bizga Telegram orqali yuboring.</p></div></div>
-        <a href="javascript:history.back()" class="block w-full py-4 bg-slate-800 rounded-2xl font-bold text-center mt-10 hover:bg-slate-700 transition-all active:scale-95">Orqaga qaytish</a>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To'lov bo'yicha yo'riqnoma / Инструкция | FreeGPT Pro</title>
+    <style>
+        *{box-sizing:border-box;margin:0;padding:0}
+        body{font-family:ui-sans-serif,system-ui,-apple-system,sans-serif;background:radial-gradient(circle at 50% -20%,#1e1b4b,#020617);min-height:100vh;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;line-height:1.5}
+        a{color:inherit;text-decoration:none}
+        @keyframes fadeInUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+        .animate-fade{animation:fadeInUp .7s ease-out forwards}
+        .glass{background:rgba(255,255,255,0.03);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border:1px solid rgba(255,255,255,0.1)}
+        .wrap{width:100%;max-width:480px;padding:36px 28px;border-radius:2.5rem;box-shadow:0 25px 50px -12px rgba(0,0,0,0.6)}
+        .top-badge{display:inline-block;padding:5px 14px;border-radius:999px;background:rgba(59,130,246,0.15);border:1px solid rgba(59,130,246,0.3);color:#60a5fa;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-bottom:12px}
+        .head{text-align:center;margin-bottom:28px}
+        h1{font-size:1.75rem;font-weight:900;line-height:1.2;margin-bottom:6px}
+        .sub{color:#94a3b8;font-size:13.5px}
+
+        .steps{display:flex;flex-direction:column;gap:14px;margin-bottom:24px}
+        .step-item{display:flex;align-items:flex-start;gap:14px;padding:16px;border-radius:1.25rem;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07)}
+        .step-num{width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#2563eb,#4f46e5);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;flex-shrink:0;box-shadow:0 4px 12px rgba(37,99,235,0.4)}
+        .step-text p{font-size:14px;color:#e2e8f0;margin-bottom:3px}
+        .step-text span{display:block;font-size:12.5px;color:#94a3b8}
+        .step-text b{color:#60a5fa}
+
+        .info-pill{padding:12px 16px;border-radius:14px;background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.25);color:#6ee7b7;font-size:12.5px;text-align:center;margin-bottom:22px;font-weight:500}
+
+        .btn-back{display:block;width:100%;padding:16px;background:rgba(30,41,59,0.85);border:1px solid rgba(255,255,255,0.12);border-radius:1.1rem;font-weight:700;font-size:15px;text-align:center;color:#fff;transition:background .2s,transform .15s}
+        .btn-back:hover{background:rgba(51,65,85,0.95)}
+        .btn-back:active{transform:scale(0.97)}
+        @media(max-width:400px){.wrap{padding:28px 20px}h1{font-size:1.5rem}}
+    </style>
+</head>
+<body>
+
+    <div class="animate-fade glass wrap">
+        <div class="head">
+            <div class="top-badge">ℹ️ Yo'riqnoma / Инструкция</div>
+            <h1>Qanday to'lash kerak?</h1>
+            <p class="sub">Как оплатить подписку за 1 минуту</p>
+        </div>
+
+        <div class="steps">
+            <div class="step-item">
+                <div class="step-num">1</div>
+                <div class="step-text">
+                    <p>Bank ilovasini oching (<b>Click, Payme, Uzum</b>).</p>
+                    <span>Откройте любое платежное приложение (Click, Payme, Uzum).</span>
+                </div>
+            </div>
+
+            <div class="step-item">
+                <div class="step-num">2</div>
+                <div class="step-text">
+                    <p><b>"O'tkazma" (P2P)</b> bo'limini tanlang va karta raqamini kiriting.</p>
+                    <span>Выберите раздел «Перевод» и вставьте скопированный номер карты.</span>
+                </div>
+            </div>
+
+            <div class="step-item">
+                <div class="step-num">3</div>
+                <div class="step-text">
+                    <p>Tanlangan tarif summasini kiriting va to'lovni tasdiqlang.</p>
+                    <span>Введите точную сумму тарифа (7.999 или 69.999) и подтвердите перевод.</span>
+                </div>
+            </div>
+
+            <div class="step-item">
+                <div class="step-num">4</div>
+                <div class="step-text">
+                    <p>Chekni skrinshot qiling va <b>"To'ladim"</b> tugmasi orqali yuboring.</p>
+                    <span>Сделайте скриншот чека и отправьте его нам в Telegram по кнопке «Я оплатил».</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="info-pill">
+            ⚡ Obuna chek yuborilgandan so‘ng 5 daqiqa ichida faollashtiriladi / Активация за 5 минут
+        </div>
+
+        <a href="javascript:if(history.length>1){history.back()}else{location.href='index.html'}" class="btn-back">
+            ← Orqaga qaytish / Вернуться назад
+        </a>
     </div>
+
 </body>
 </html>
+
 
 
