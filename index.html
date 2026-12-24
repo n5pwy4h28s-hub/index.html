@@ -1,108 +1,113 @@
 
-
 <!DOCTYPE html>
 <html lang="uz">
 <head>
-    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FreeGPT Pro</title>
-    <style>
-        *{box-sizing:border-box;margin:0;padding:0}
-        body{font-family:ui-sans-serif,system-ui,-apple-system,sans-serif;background:radial-gradient(circle at 50% -20%,#1e1b4b,#020617);min-height:100vh;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px}
-        a{color:inherit;text-decoration:none}
-        @keyframes fadeInUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
-        .animate-fade{animation:fadeInUp .8s ease-out forwards}
-        .glass-card{background:rgba(255,255,255,0.03);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,0.1)}
-        .hero{text-align:center;margin-bottom:48px}
-        .title{font-size:clamp(3.2rem,8vw,4.5rem);font-weight:900;line-height:1.1;margin-bottom:20px;background:linear-gradient(to right,#60a5fa,#6366f1);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-        .sub{color:#94a3b8;font-size:1.125rem;max-width:28rem;margin:0 auto 28px}
-        .btn-free{display:inline-block;padding:16px 28px;border-radius:1rem;font-weight:700;font-size:1rem;color:#93c5fd;border:1px solid rgba(59,130,246,0.4);transition:transform .2s}
-        .btn-free:hover{transform:scale(1.02)}
-        .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;width:100%;max-width:56rem;margin-bottom:36px}
-        .feat{padding:24px;border-radius:1.5rem}
-        .feat-ico{font-size:1.5rem;margin-bottom:8px}
-        .feat h3{font-weight:700;font-size:1rem;margin-bottom:4px}
-        .feat p{color:#94a3b8;font-size:.75rem;line-height:1.4}
-        .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:32px;width:100%;max-width:56rem}
-        .card{padding:40px;border-radius:2rem;display:flex;flex-direction:column;justify-content:space-between;transition:transform .2s}
-        .card:hover{transform:scale(1.02)}
-        .card-blue{border-bottom:4px solid #3b82f6}
-        .card-yellow{border-bottom:4px solid #eab308;background:linear-gradient(to bottom,rgba(234,179,8,0.1),transparent)}
-        .badge-y{color:#eab308;font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:.75rem;margin-bottom:8px}
-        .card h2{font-size:1.5rem;font-weight:700;margin-bottom:8px}
-        .price{font-size:3rem;font-weight:900;margin-bottom:24px;line-height:1}
-        .price span{font-size:1.125rem;font-weight:400;color:#64748b}
-        .list{list-style:none;margin-bottom:32px;font-size:.875rem;color:#cbd5e1}
-        .list li{margin-bottom:10px}
-        .btn-b{width:100%;padding:20px;background:#2563eb;border-radius:1rem;font-weight:700;text-align:center;font-size:1.125rem}
-        .btn-y{width:100%;padding:20px;background:#eab308;color:#000;border-radius:1rem;font-weight:700;text-align:center;font-size:1.125rem}
-        .note{margin-top:28px;text-align:center;color:#94a3b8;font-size:.75rem}
-        footer{margin-top:64px;text-align:center;color:#64748b;font-size:.875rem}
-        footer a{color:#60a5fa}
-        .mono{margin-top:8px;font-family:monospace}
-        @media(max-width:768px){.grid-3,.grid-2{grid-template-columns:1fr}.card{padding:32px 24px}}
-    </style>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>FreeGPT Pro</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#09090b;color:#fafafa;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:44px 18px}
+a{color:inherit;text-decoration:none}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes dot{0%,80%,100%{transform:scale(.6);opacity:.35}40%{transform:scale(1);opacity:1}}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:#141417;border:1px solid #27272a;font-size:12px;color:#a1a1aa;margin-bottom:18px}
+.p-dot{width:7px;height:7px;border-radius:50%;background:#22c55e}
+.hero{text-align:center;max-width:540px;margin-bottom:32px}
+h1{font-size:clamp(2.6rem,7vw,4rem);font-weight:800;letter-spacing:-.04em;margin-bottom:12px}
+.sub{color:#a1a1aa;font-size:15px;line-height:1.5;margin-bottom:22px}
+.btn-try{display:inline-block;padding:14px 26px;border-radius:14px;background:#fff;color:#09090b;font-weight:700;font-size:15px}
+.demo{width:100%;max-width:380px;margin-bottom:48px}
+.tabs{display:flex;justify-content:center;gap:6px;margin-bottom:12px}
+.tab{padding:7px 14px;border-radius:10px;background:#141417;border:1px solid #27272a;color:#a1a1aa;font-size:12px;font-weight:600;cursor:pointer}
+.tab.active{background:#fafafa;color:#09090b;border-color:#fafafa}
+.phone{border-radius:30px;background:#121215;border:1px solid #27272a;overflow:hidden;box-shadow:0 25px 50px rgba(0,0,0,.8)}
+.tg-top{display:flex;align-items:center;gap:10px;padding:12px 16px;background:#18181b;border-bottom:1px solid #27272a}
+.ava{width:34px;height:34px;border-radius:50%;background:#27272a;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:12px}
+.tg-t{font-size:14px;font-weight:700}
+.tg-s{font-size:11px;color:#3b82f6;height:14px}
+.chat{height:230px;padding:14px;display:flex;flex-direction:column;gap:10px;overflow-y:auto;background:#0e0e11}
+.msg{max-width:85%;padding:10px 13px;border-radius:16px;font-size:13px;line-height:1.4;animation:pop .25s ease-out forwards}
+.out{align-self:flex-end;background:#2563eb;color:#fff;border-bottom-right-radius:4px}
+.in{align-self:flex-start;background:#1c1c21;border:1px solid #27272a;color:#e4e4e7;border-bottom-left-radius:4px}
+.tm{display:block;text-align:right;font-size:10px;opacity:.6;margin-top:4px}
+.typ{align-self:flex-start;background:#1c1c21;border:1px solid #27272a;padding:10px 14px;border-radius:16px;display:none;gap:4px}
+.typ.show{display:inline-flex}
+.d{width:6px;height:6px;border-radius:50%;background:#a1a1aa;animation:dot 1.2s infinite}
+.d:nth-child(2){animation-delay:.2s}.d:nth-child(3){animation-delay:.4s}
+.ibar{display:flex;align-items:center;gap:8px;padding:8px 12px;background:#18181b;border-top:1px solid #27272a}
+.ibox{flex:1;height:34px;padding:0 12px;border-radius:17px;background:#09090b;border:1px solid #27272a;display:flex;align-items:center;font-size:12.5px;overflow:hidden;white-space:nowrap}
+.ph{color:#52525b}
+.send{width:34px;height:34px;border-radius:50%;background:#2563eb;color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;transition:transform .1s}
+.send.tap{transform:scale(.82)}
+.kb{background:#121215;padding:7px 5px 9px;border-top:1px solid #1f1f23;user-select:none}
+.kr{display:flex;justify-content:center;gap:4px;margin-bottom:4px}
+.k{height:25px;flex:1;max-width:30px;border-radius:5px;background:#222226;color:#d4d4d8;font-size:11px;display:flex;align-items:center;justify-content:center;transition:background .07s,transform .07s}
+.k.sp{max-width:140px;flex:4;font-size:10px;color:#71717a}
+.k.on{background:#52525b;color:#fff;transform:translateY(-2px)}
+.grid3,.grid2{display:grid;gap:16px;width:100%;max-width:800px;margin-bottom:32px}
+.grid3{grid-template-columns:repeat(3,1fr)}.grid2{grid-template-columns:repeat(2,1fr)}
+.box{background:#111113;border:1px solid #27272a;border-radius:18px;padding:20px}
+.box h3{font-size:14px;margin-bottom:6px}.box p{font-size:12.5px;color:#a1a1aa}
+.plan{background:#111113;border:1px solid #27272a;border-radius:22px;padding:28px;display:flex;flex-direction:column;justify-content:space-between}
+.pro{border-color:#52525b;background:linear-gradient(180deg,#18181b,#111113)}
+.tag{font-size:11px;font-weight:700;text-transform:uppercase;color:#a1a1aa;margin-bottom:8px}
+.pro .tag{color:#eab308}
+.price{font-size:38px;font-weight:800;margin:6px 0 20px}.price span{font-size:14px;color:#71717a;font-weight:400}
+.ul{list-style:none;margin-bottom:24px;font-size:13px;color:#d4d4d8}.ul li{padding:5px 0}
+.btn{width:100%;padding:15px;border-radius:13px;font-weight:700;text-align:center;font-size:15px}
+.b-dark{background:#27272a}.b-gold{background:#eab308;color:#09090b}
+footer{margin-top:36px;text-align:center;font-size:13px;color:#52525b}
+footer a{color:#a1a1aa}
+@media(max-width:768px){.grid3,.grid2{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
-    <div class="animate-fade hero">
-        <h1 class="title">FreeGPT Pro</h1>
-        <p class="sub">Sun'iy intellekt kelajagi smartfoningizda. Cheksiz. Tez. Kuchli.</p>
-        <a id="bot-link" href="#" target="_blank" class="glass-card btn-free">🎁 Bepul sinab ko‘rish (5 ta so‘rov) / Попробовать бесплатно</a>
-    </div>
+<div class="pill"><span class="p-dot"></span><span>@FreeGPT_freeai_bot • Telegram</span></div>
+<div class="hero">
+<h1>FreeGPT Pro</h1>
+<p class="sub">Sun'iy intellekt to‘g‘ridan-to‘g‘ri Telegramda. Tez, aniq va o‘zbek hamda rus tillarida.</p>
+<a id="bot-link" href="#" target="_blank" class="btn-try">Bepul sinab ko‘rish (5 ta so‘rov) →</a>
+</div>
+<div class="demo">
+<div class="tabs">
+<button class="tab active" onclick="sw(0)">🎓 O‘qish</button>
+<button class="tab" onclick="sw(1)">💻 Kod</button>
+<button class="tab" onclick="sw(2)">💼 Biznes</button>
+</div>
+<div class="phone">
+<div class="tg-top"><div class="ava">AI</div><div><div class="tg-t">FreeGPT Pro</div><div id="st" class="tg-s">bot • online</div></div></div>
+<div id="ch" class="chat"><div id="tp" class="typ"><div class="d"></div><div class="d"></div><div class="d"></div></div></div>
+<div class="ibar"><div id="ib" class="ibox"><span class="ph">Xabar...</span></div><div id="sb" class="send">➤</div></div>
+<div class="kb">
+<div class="kr"><div class="k">Q</div><div class="k">W</div><div class="k">E</div><div class="k">R</div><div class="k">T</div><div class="k">Y</div><div class="k">U</div><div class="k">I</div><div class="k">O</div><div class="k">P</div></div>
+<div class="kr"><div class="k">A</div><div class="k">S</div><div class="k">D</div><div class="k">F</div><div class="k">G</div><div class="k">H</div><div class="k">J</div><div class="k">K</div><div class="k">L</div></div>
+<div class="kr"><div class="k">Z</div><div class="k">X</div><div class="k">C</div><div class="k">V</div><div class="k">B</div><div class="k">N</div><div class="k">M</div></div>
+<div class="kr"><div class="k sp">space</div></div>
+</div>
+</div>
+</div>
+<div class="grid3">
+<div class="box"><h3>Tezkor javob / Быстро</h3><p>Referat, esse, kod va masalalarni bir necha soniyada tayyorlaydi.</p></div>
+<div class="box"><h3>O‘zbek va Rus tillari</h3><p>Ikkala tilda ham tabiiy va xatosiz muloqot qiladi.</p></div>
+<div class="box"><h3>So‘mda to‘lov / Оплата</h3><p>Uzcard, Humo, Click va Payme orqali oson to‘lang.</p></div>
+</div>
+<div class="grid2">
+<a href="monthlypay.html" class="plan"><div><div class="tag">Start / Базовый</div><h2>1 Oy / 1 Месяц</h2><div class="price">7.999 <span>so'm</span></div><ul class="ul"><li>— Cheksiz matnli so‘rovlar</li><li>— Navbatsiz tezkor javob</li><li>— 24/7 qo‘llab-quvvatlash</li></ul></div><div class="btn b-dark">Tanlash / Выбрать</div></a>
+<a href="yearlypay.html" class="plan pro"><div><div class="tag">Eng yaxshi / Рекомендуем (-27%)</div><h2>1 Yil / 1 Год</h2><div class="price">69.999 <span>so'm</span></div><ul class="ul"><li>— Barcha oylik imkoniyatlar</li><li>— 26.000 so‘m foyda</li><li>— Yangi funksiyalarga birinchi kirish</li></ul></div><div class="btn b-gold">Faollashtirish / Активировать</div></a>
+</div>
+<footer><p>Yordam / Поддержка: <a href="tel:+998773017540">+998 77 (301) 75-40</a></p><p style="margin-top:6px;font-family:monospace">© 2026 by Davronbekov | @wumoke</p></footer>
+<script>
+document.getElementById('bot-link').href='https://'+'t.me/FreeGPT_freeai_bot';
+var data=[
+{q:"Iqtisodiyotdan kurs ishi rejasini tuzib ber",a:"<b>Tayyor! Kurs ishi rejasi:</b><br>1. Kirish: Mavzuning dolzarbligi<br>2. Bozor iqtisodiyoti asoslari<br>3. O‘zbekiston misolida tahlil<br>4. Xulosa va takliflar"},
+{q:"Напиши функцию на Python для сортировки",a:"<b>Готово! Вот чистый код:</b><br>def sort_items(arr):<br>&nbsp;&nbsp;return sorted(arr)<br>Работает за 0.01 сек."},
+{q:"Kiyim do‘koni uchun reklama matni yoz",a:"<b>Yangi kolleksiya sotuvda!</b><br>Sifatli mato, zamonaviy uslub va hamyonbop narxlar. Hoziroq buyurtma bering!"}
+],tid=0,ks=document.querySelectorAll('.k:not(.sp)'),sp=document.querySelector('.k.sp');
+function pk(c){var e=c===' '?sp:ks[Math.floor(Math.random()*ks.length)];if(e){e.classList.add('on');setTimeout(()=>e.classList.remove('on'),80)}}
+function add(h,u){var c=document.getElementById('ch'),t=document.getElementById('tp'),d=document.createElement('div');d.className='msg '+(u?'out':'in');d.innerHTML=h+'<span class="tm">23:00'+(u?' ✓✓':'')+'</span>';c.insertBefore(d,t);c.scrollTop=c.scrollHeight}
+function w(ms){return new Promise(r=>setTimeout(r,ms))}
+async function run(i){var id=++tid,it=data[i],c=document.getElementById('ch'),t=document.getElementById('tp'),b=document.getElementById('ib'),s=document.getElementById('sb'),st=document.getElementById('st');c.querySelectorAll('.msg').forEach(m=>m.remove());t.classList.remove('show');st.textContent='bot • online';b.innerHTML='Xabar...';await w(400);if(id!==tid)return;var str='';for(var ch of it.q){if(id!==tid)return;str+=ch;b.textContent=str;pk(ch);await w(45+Math.random()*30)}await w(250);if(id!==tid)return;s.classList.add('tap');await w(120);s.classList.remove('tap');b.innerHTML='Xabar...';add(it.q,1);await w(300);if(id!==tid)return;st.textContent='yozmoqda...';t.classList.add('show');c.scrollTop=c.scrollHeight;await w(1200);if(id!==tid)return;t.classList.remove('show');st.textContent='bot • online';add(it.a,0);await w(4000);if(id!==tid)return;var nx=(i+1)%data.length;setT(nx);run(nx)}
+function setT(i){document.querySelectorAll('.tab').forEach((b,idx)=>b.classList.toggle('active',idx===i))}
+function sw(i){setT(i);run(i)}
+run(0);
 
-    <div class="animate-fade grid-3">
-        <div class="glass-card feat">
-            <div class="feat-ico">⚡</div>
-            <h3>Tezkor javob / Быстрый ответ</h3>
-            <p>Referat, esse, kod va masalalarni 5 soniyada yechadi. / Рефераты и код за 5 секунд.</p>
-        </div>
-        <div class="glass-card feat">
-            <div class="feat-ico">🇺🇿🇷🇺</div>
-            <h3>O‘zbek va Rus tillarida</h3>
-            <p>Ikkala tilda ham xatosiz tushunadi va javob beradi. / Грамотно на двух языках.</p>
-        </div>
-        <div class="glass-card feat">
-            <div class="feat-ico">💳</div>
-            <h3>Qulay to‘lov / Удобная оплата</h3>
-            <p>Uzcard, Humo, Click va Payme orqali so‘mda to‘lang. / Оплата в сумах без зарубежных карт.</p>
-        </div>
-    </div>
-
-    <div class="animate-fade grid-2">
-        <a href="monthlypay.html" class="glass-card card card-blue">
-            <div>
-                <h2>1 Oy / 1 Месяц</h2>
-                <div class="price">7.999 <span>so'm</span></div>
-                <ul class="list">
-                    <li>✓ Cheksiz matnli so‘rovlar / Безлимит запросов</li>
-                    <li>✓ Navbatsiz tezkor javob / Высокая скорость</li>
-                    <li>✓ 24/7 qo‘llab-quvvatlash / Поддержка 24/7</li>
-                </ul>
-            </div>
-            <div class="btn-b">Tanlash / Выбрать</div>
-        </a>
-
-        <a href="yearlypay.html" class="glass-card card card-yellow">
-            <div>
-                <div class="badge-y">Eng yaxshi / Рекомендуем</div>
-                <h2>1 Yil / 1 Год</h2>
-                <div class="price">69.999 <span>so'm</span></div>
-                <ul class="list">
-                    <li>✓ Barcha oylik imkoniyatlar / Всё из тарифа на месяц</li>
-                    <li>✓ 26.000 so‘m foyda / Выгода 26.000 сум</li>
-                    <li>✓ Yangi funksiyalarga birinchi kirish / Ранний доступ</li>
-                </ul>
-            </div>
-            <div class="btn-y">Faollashtirish / Активировать</div>
-        </a>
-    </div>
-
-    <p class="animate-fade note">To‘lov: Uzcard, Humo, Click, Payme • Aktivatsiya 5 daqiqada / Активация за 5 минут</p>
-
-    <footer class="animate-fade">
-        <p>Yordam / Поддержка: <a href="tel:+998773017540">+98 77 (301) 75-40</a></p>
-        <p class="mono">© 2026 by Davronbekov | @wumoke</p>
-    </footer>
-
-    <script>document.getElementById('bot-link').href = 'https://' + 't.me/FreeGPT_freeai_bot';</script>
-</body>
-</html>
