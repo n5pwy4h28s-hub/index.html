@@ -1,115 +1,53 @@
 
-
 <!DOCTYPE html>
 <html lang="uz">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>To'lov — 1 Yil / 1 Год | FreeGPT Pro</title>
-    <style>
-        *{box-sizing:border-box;margin:0;padding:0}
-        body{font-family:ui-sans-serif,system-ui,-apple-system,sans-serif;background:radial-gradient(circle at 50% -20%,#1e1b4b,#020617);min-height:100vh;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px}
-        a{color:inherit;text-decoration:none}
-        @keyframes fadeInUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
-        .animate-fade{animation:fadeInUp .7s ease-out forwards}
-        .glass{background:rgba(255,255,255,0.03);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border:1px solid rgba(234,179,8,0.22)}
-        .wrap{width:100%;max-width:420px;padding:36px 28px;border-radius:2.5rem;text-align:center;box-shadow:0 25px 50px -12px rgba(0,0,0,0.65);background:linear-gradient(180deg,rgba(234,179,8,0.08),rgba(255,255,255,0.02))}
-        .plan-tag{display:inline-block;padding:5px 14px;border-radius:999px;background:rgba(234,179,8,0.16);border:1px solid rgba(234,179,8,0.35);color:#facc15;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-bottom:12px}
-        h1{font-size:2rem;font-weight:900;margin-bottom:6px}
-        .save-note{font-size:12px;color:#fde047;margin-bottom:14px;font-weight:600}
-        .amount-box{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:14px;background:rgba(255,255,255,0.04);border:1px solid rgba(234,179,8,0.2);margin-bottom:28px;cursor:pointer;transition:transform .15s,border-color .2s}
-        .amount-box:hover{border-color:rgba(250,204,21,0.6)}
-        .amount-box:active{transform:scale(0.96)}
-        .amount-label{color:#94a3b8;font-size:14px}
-        .amount-val{font-size:20px;font-weight:800;color:#fff}
-        .copy-mini{font-size:12px;color:#facc15}
-
-        /* Премиальная золотая карта */
-        .bank-card{position:relative;overflow:hidden;padding:24px 22px;border-radius:1.5rem;background:linear-gradient(135deg,rgba(234,179,8,0.24),rgba(15,23,42,0.94));border:1px solid rgba(250,204,21,0.4);text-align:left;margin-bottom:26px;cursor:pointer;transition:transform .2s,border-color .2s,box-shadow .2s;box-shadow:0 12px 30px -10px rgba(234,179,8,0.3)}
-        .bank-card:hover{border-color:#facc15;transform:translateY(-2px)}
-        .bank-card:active{transform:scale(0.97)}
-        .card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
-        .chip{width:38px;height:28px;border-radius:6px;background:linear-gradient(135deg,#fef08a,#ca8a04)}
-        .tap-hint{font-size:11px;color:#fef08a;background:rgba(234,179,8,0.22);padding:4px 10px;border-radius:999px;font-weight:600}
-        .card-num{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:21px;font-weight:700;letter-spacing:1.5px;color:#facc15;margin-bottom:18px;white-space:nowrap}
-        .card-bottom{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:#94a3b8;text-transform:uppercase;letter-spacing:1px}
-        .card-owner{font-weight:700;color:#e2e8f0}
-
-        /* Кнопки */
-        .btn-primary{display:block;width:100%;padding:18px 16px;background:linear-gradient(90deg,#eab308,#f59e0b);border-radius:1.1rem;font-weight:800;font-size:16px;color:#020617;margin-bottom:12px;box-shadow:0 10px 25px -8px rgba(234,179,8,0.55);transition:transform .15s,opacity .2s}
-        .btn-primary:hover{opacity:.95}
-        .btn-primary:active{transform:scale(0.97)}
-        .btn-secondary{display:block;width:100%;padding:14px 16px;background:rgba(30,41,59,0.7);border:1px solid rgba(255,255,255,0.1);border-radius:1.1rem;font-weight:600;font-size:13px;color:#cbd5e1;margin-bottom:20px;transition:background .2s,color .2s}
-        .btn-secondary:hover{background:rgba(51,65,85,0.8);color:#fff}
-        .back-link{display:inline-block;color:#64748b;font-size:13px;font-weight:500;transition:color .2s}
-        .back-link:hover{color:#fff}
-
-        /* Уведомление */
-        .toast{position:fixed;bottom:28px;left:50%;transform:translateX(-50%) translateY(80px);background:#facc15;color:#020617;font-weight:700;font-size:14px;padding:12px 24px;border-radius:999px;box-shadow:0 10px 25px rgba(250,204,21,0.4);opacity:0;transition:all .3s ease;pointer-events:none;z-index:50;white-space:nowrap}
-        .toast.show{transform:translateX(-50%) translateY(0);opacity:1}
-        @media(max-width:380px){.card-num{font-size:18px}.wrap{padding:28px 20px}}
-    </style>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>To'lov — 1 Yil | FreeGPT Pro</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#09090b;color:#fafafa;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+a{color:inherit;text-decoration:none}
+.box{width:100%;max-width:400px;background:#111113;border:1px solid #3f3f46;border-radius:28px;padding:32px 24px;text-align:center}
+.tag{display:inline-block;padding:5px 12px;border-radius:999px;background:rgba(234,179,8,.12);border:1px solid rgba(234,179,8,.3);color:#eab308;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px}
+h1{font-size:28px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px}
+.save{font-size:12px;color:#eab308;margin-bottom:14px;font-weight:600}
+.sum{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:12px;background:#18181b;border:1px solid #27272a;margin-bottom:24px;cursor:pointer;font-size:14px;color:#a1a1aa}
+.sum b{color:#fff;font-size:18px}
+.card{background:linear-gradient(145deg,#221f17,#121215);border:1px solid rgba(234,179,8,.35);border-radius:20px;padding:22px 20px;text-align:left;margin-bottom:22px;cursor:pointer;transition:transform .15s,border-color .2s}
+.card:hover{border-color:#eab308}.card:active{transform:scale(.98)}
+.c-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+.chip{width:34px;height:24px;border-radius:5px;background:#eab308;opacity:.85}
+.hint{font-size:11px;color:#fde047;background:rgba(234,179,8,.15);padding:4px 10px;border-radius:999px}
+.num{font-family:ui-monospace,monospace;font-size:20px;font-weight:700;letter-spacing:1.2px;color:#facc15;margin-bottom:16px;white-space:nowrap}
+.c-bot{display:flex;justify-content:space-between;font-size:11px;color:#71717a;text-transform:uppercase}
+.c-bot b{color:#e4e4e7}
+.btn-y{display:block;width:100%;padding:16px;background:#eab308;color:#09090b;border-radius:14px;font-weight:800;font-size:15px;margin-bottom:10px}
+.btn-g{display:block;width:100%;padding:14px;background:#18181b;border:1px solid #27272a;color:#a1a1aa;border-radius:14px;font-weight:600;font-size:13px;margin-bottom:18px}
+.back{font-size:13px;color:#71717a}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(70px);background:#eab308;color:#09090b;font-weight:700;font-size:13px;padding:10px 20px;border-radius:999px;opacity:0;transition:all .25s;pointer-events:none}
+.toast.show{transform:translateX(-50%) translateY(0);opacity:1}
+</style>
 </head>
 <body>
-
-    <div class="animate-fade glass wrap">
-        <div class="plan-tag">★ Eng yaxshi tanlov / VIP</div>
-        <h1>1 Yil / 1 Год</h1>
-        <div class="save-note">26.000 so'm tejaladi / Выгода 26.000 сум (-27%)</div>
-
-        <div class="amount-box" onclick="copyText('69999', 'Summa nusxalandi / Сумма скопирована!')">
-            <span class="amount-label">To'lov / Сумма:</span>
-            <span class="amount-val">69.999 so'm</span>
-            <span class="copy-mini">📋</span>
-        </div>
-
-        <div class="bank-card" onclick="copyText('4413597603876747', 'Karta nusxalandi / Карта скопирована!')">
-            <div class="card-top">
-                <div class="chip"></div>
-                <span class="tap-hint">📋 Nusxalash / Копировать</span>
-            </div>
-            <div class="card-num">4413 5976 0387 6747</div>
-            <div class="card-bottom">
-                <span class="card-owner">A.J</span>
-                <span>UZCARD / HUMO / VISA</span>
-            </div>
-        </div>
-
-        <a id="pay-tg" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary">
-            ✅ To'ladim (chekni yuborish) / Я оплатил
-        </a>
-
-        <a href="instruction.html" class="btn-secondary">
-            ℹ️ Qanday to'lash kerak? / Как оплатить?
-        </a>
-
-        <a href="index.html" class="back-link">← Orqaga / Назад</a>
-    </div>
-
-    <div id="toast" class="toast">Nusxalandi!</div>
-
-    <script>
-        var msg = encodeURIComponent("Assalomu alaykum! 1 yillik VIP (69.999 so'm) obunani to'ladim. Mana chekim:");
-        document.getElementById('pay-tg').href = 'https://' + 't.me/wumoke?text=' + msg;
-
-        var toastTimer;
-        function copyText(text, label) {
-            if (navigator.clipboard && navigator.clipboard.writeText) {
-                navigator.clipboard.writeText(text);
-            } else {
-                var inp = document.createElement('input');
-                inp.value = text;
-                document.body.appendChild(inp);
-                inp.select();
-                document.execCommand('copy');
-                document.body.removeChild(inp);
-            }
-            var t = document.getElementById('toast');
-            t.textContent = '✓ ' + label;
-            t.classList.add('show');
-            clearTimeout(toastTimer);
-            toastTimer = setTimeout(function() { t.classList.remove('show'); }, 2200);
-        }
-    </script>
+<div class="box">
+<div class="tag">★ Eng yaxshi / VIP</div>
+<h1>1 Yil / 1 Год</h1>
+<div class="save">26.000 so'm tejaladi (-27%)</div>
+<div class="sum" onclick="cp('69999','Summa nusxalandi!')">To'lov: <b>69.999 so'm</b> 📋</div>
+<div class="card" onclick="cp('4413597603876747','Karta nusxalandi!')">
+<div class="c-top"><div class="chip"></div><span class="hint">📋 Nusxalash</span></div>
+<div class="num">4413 5976 0387 6747</div>
+<div class="c-bot"><b>A.J</b><span>UZCARD / HUMO / VISA</span></div>
+</div>
+<a id="tg" href="#" target="_blank" class="btn-y">To'ladim (chekni yuborish) →</a>
+<a href="instruction.html" class="btn-g">Qanday to'lash kerak? / Инструкция</a>
+<a href="index.html" class="back">← Orqaga / Назад</a>
+</div>
+<div id="t" class="toast"></div>
+<script>
+document.getElementById('tg').href='https://'+'t.me/wumoke?text='+encodeURIComponent("Assalomu alaykum! 1 yillik VIP (69.999 so'm) obunani to'ladim. Mana chekim:");
+var tm;function cp(v,m){navigator.clipboard?.writeText(v);var el=document.getElementById('t');el.textContent='✓ '+m;el.classList.add('show');clearTimeout(tm);tm=setTimeout(()=>el.classList.remove('show'),2000)}
+</script>
 </body>
 </html>
